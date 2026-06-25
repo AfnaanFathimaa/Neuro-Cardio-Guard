@@ -22,3 +22,12 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+
+data/
+*.zip
+*.csv
+*.xws
+__pycache__/
+venv/
+.env
